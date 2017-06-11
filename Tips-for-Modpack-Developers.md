@@ -1,5 +1,3 @@
-# Tips for Modpack Developers
-
 ### Balance
 There are a number of values a modpack developer can tweak to balance Immersive Petroleum with their pack.
 
