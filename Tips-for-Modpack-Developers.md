@@ -2,6 +2,7 @@
 There are a number of values a modpack developer can tweak to balance Immersive Petroleum with their pack.
 
 **Extraction**:
+
 D:reservoir_chance - Default chance for a fluid reservoir of some type to spawn. Lowering this makes oil far more valuable.
 
 I:pumpjack_consumption - Default flux / tick cost of the Pumpjack. This is a major balancing point, see below spreadsheet.
@@ -11,6 +12,7 @@ I:pumpjack_speed - How many mB of fluid is extracted every tick by a single Pump
 B:req_pipes - Whether the player must build pipes down to bedrock to use the Pumpjack. Recommended to keep disabled but may prove useful in hardcore packs.
 
 **Refining**:
+
 D:distillationTower_energyModifier - Default cost of the Distillation Tower is 2048 flux / operation. Increasing this number to 2.0 will double the flux cost, halving it will half the flux cost.
 
 D:distillationTower_timeModifier - Not super useful, but lets you make each operation in the Distillation Tower take longer if it is increased.
