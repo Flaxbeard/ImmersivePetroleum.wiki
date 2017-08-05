@@ -38,38 +38,36 @@ Dimension Blacklist/Whitelist: List dimension IDs separated by commas. A reservo
 
 Biome Blacklist/Whitelist: List biome dictionary tags separated by commas. These tags correspond to biome types, all valid tags are listed below:
 
-
 **Climate:**
-HOT (Hot temperature / climate)
-COLD (Cold temperature / climate)
-SPARSE (Little vegetation)
-DENSE (Dense vegetation)
-WET (Wet climate)
-DRY (Dry climate)
-SAVANNA (Dry, desert trees i.e. Acacia)
-CONIFEROUS (Snowy trees, i.e. Spruce)
-JUNGLE (Jungle trees)
-
+* HOT (Hot temperature / climate)
+* COLD (Cold temperature / climate)
+* SPARSE (Little vegetation)
+* DENSE (Dense vegetation)
+* WET (Wet climate)
+* DRY (Dry climate)
+* SAVANNA (Dry, desert trees i.e. Acacia)
+* CONIFEROUS (Snowy trees, i.e. Spruce)
+* JUNGLE (Jungle trees)
 
 **Tags:**
-SPOOKY
-DEAD
-LUSH
-NETHER
-END
-MUSHROOM
-MAGICAL
-RARE
-OCEAN
-RIVER
-MESA
-FOREST
-PLAINS
-MOUNTAIN
-HILLS
-SWAMP
-SANDY
-SNOWY
-WASTELAND
-BEACH
-VOID
+* SPOOKY
+* DEAD
+* LUSH
+* NETHER
+* END
+* MUSHROOM
+* MAGICAL
+* RARE
+* OCEAN
+* RIVER
+* MESA
+* FOREST
+* PLAINS
+* MOUNTAIN
+* HILLS
+* SWAMP
+* SANDY
+* SNOWY
+* WASTELAND
+* BEACH
+* VOID
