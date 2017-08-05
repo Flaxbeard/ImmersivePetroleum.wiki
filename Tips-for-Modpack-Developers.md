@@ -73,3 +73,22 @@ Each has ten components. In order, they are the reservoir name, the fluid ID of 
 * WASTELAND
 * BEACH
 * VOID
+
+### Distillation Recipes
+Modpack developers may also edit, add, and remove Distillation Tower recipes. Each recipe has two components, the recipe and byproduct. Both defaults are shown below:
+
+Recipe:
+
+    2048, oil, 75 -> lubricant, 9, diesel, 27, gasoline, 39
+
+Byproduct:
+
+    immersivepetroleum:material, 1, 0, 7
+
+The first term in the recipe is the RF cost for the operation. The second term is the fluid that will be distilled, and the third is the amount of fluid in mB used in each operation. After the arrow, fluids and amounts are listed. Each term is a fluid ID and the amount of fluid in mB produced. For example, if the distillation tower should produce Galacticraft fuel, the config could be changed to:
+
+    2048, oil, 75 -> lubricant, 9, diesel, 27, gasoline, 30, fuel, 9
+
+Byproducts have four components, an item name, stack size, metadata, and percent chance. If no byproduct is desired in a particular recipe, a byproduct line must still be added. The percent chance in this case should be set to zero, as so:
+
+    immersivepetroleum:material, 1, 0, 0
