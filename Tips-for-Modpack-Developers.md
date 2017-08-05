@@ -41,36 +41,64 @@ Biome Blacklist/Whitelist: List biome dictionary tags separated by commas. These
 Climate:
 `
 HOT (Hot temperature / climate)
+
 COLD (Cold temperature / climate)
+
 SPARSE (Little vegetation)
+
 DENSE (Dense vegetation)
+
 WET (Wet climate)
+
 DRY (Dry climate)
+
 SAVANNA (Dry, desert trees i.e. Acacia)
+
 CONIFEROUS (Snowy trees, i.e. Spruce)
+
 JUNGLE (Jungle trees)
 `
 Tags:
 `
 SPOOKY
+
 DEAD
+
 LUSH
+
 NETHER
+
 END
+
 MUSHROOM
+
 MAGICAL
+
 RARE
+
 OCEAN
+
 RIVER
+
 MESA
+
 FOREST
+
 PLAINS
+
 MOUNTAIN
+
 HILLS
+
 SWAMP
+
 SANDY
+
 SNOWY
+
 WASTELAND
+
 BEACH
+
 VOID
 `
