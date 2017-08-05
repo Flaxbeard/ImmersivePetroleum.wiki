@@ -36,4 +36,41 @@ Weight: Used in a weighted random calculation with the weights of other valid re
 
 Dimension Blacklist/Whitelist: List dimension IDs separated by commas. A reservoir with a whitelist does not use its blacklist. Example: [0, 1, -1] (Only in Overworld, End, and Nether).
 
-Biome Blacklist/Whitelist: List biome names separated by commas. Use the biome names displayed in the F3 debug menu in Minecraft. Capitalization/spacing does not matter. Example: [JungleEdge, Birch Forest Hills, mesa]
+Biome Blacklist/Whitelist: List biome dictionary tags separated by commas. These tags correspond to biome types, all valid tags are listed below:
+
+Climate:
+`
+HOT (Hot temperature / climate)
+COLD (Cold temperature / climate)
+SPARSE (Little vegetation)
+DENSE (Dense vegetation)
+WET (Wet climate)
+DRY (Dry climate)
+SAVANNA (Dry, desert trees i.e. Acacia)
+CONIFEROUS (Snowy trees, i.e. Spruce)
+JUNGLE (Jungle trees)
+`
+Tags:
+`
+SPOOKY
+DEAD
+LUSH
+NETHER
+END
+MUSHROOM
+MAGICAL
+RARE
+OCEAN
+RIVER
+MESA
+FOREST
+PLAINS
+MOUNTAIN
+HILLS
+SWAMP
+SANDY
+SNOWY
+WASTELAND
+BEACH
+VOID
+`
